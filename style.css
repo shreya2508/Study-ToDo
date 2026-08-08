@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f7f7;
+    color: #222;
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+
+/* ---------------- HOME PAGE ---------------- */
+
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 30px;
+}
+
+
+/* Section Cards */
+
+#sectionCards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.section-card {
+    background: white;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 12px;
+    cursor: pointer;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+
+    transition: 0.2s;
+}
+
+.section-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+
+/* ---------------- TOPICS PAGE ---------------- */
+
+.hidden {
+    display: none;
+}
+
+#backButton {
+    background: #222;
+    color: white;
+
+    border: none;
+    border-radius: 7px;
+
+    padding: 9px 16px;
+
+    cursor: pointer;
+
+    margin-bottom: 25px;
+
+    font-size: 14px;
+}
+
+#backButton:hover {
+    background: #444;
+}
+
+#sectionTitle {
+    margin-bottom: 25px;
+}
+
+
+/* Topic Header */
+
+.topic-header,
+.topic-row {
+    display: grid;
+
+    grid-template-columns: 1fr 130px 140px 110px;
+
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+/* Header */
+
+.topic-header {
+    background: #eeeeee;
+
+    padding: 14px;
+
+    border-radius: 8px 8px 0 0;
+
+    font-weight: bold;
+
+    text-align: center;
+}
+
+.topic-header span:first-child {
+    text-align: left;
+}
+
+
+/* Topic Row */
+
+.topic-row {
+    background: white;
+
+    padding: 13px;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+.topic-row:last-child {
+    border-radius: 0 0 8px 8px;
+}
+
+
+/* Topic Name */
+
+.topic-name {
+    font-size: 15px;
+}
+
+
+/* ---------------- HEART CHECKBOX ---------------- */
+
+.heart-checkbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* Hide actual checkbox */
+
+.heart-checkbox input {
+    display: none;
+}
+
+
+/* Heart */
+
+.heart {
+    font-size: 25px;
+
+    color: #cccccc;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+    line-height: 1;
+}
+
+
+/* Checked Heart */
+
+.heart-checkbox input:checked + .heart {
+    color: red;
+
+    transform: scale(1.15);
+}
+
+
+/* ---------------- CURRENT AFFAIRS ---------------- */
+
+.date-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: white;
+
+    padding: 14px 18px;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+.date-row:first-child {
+    border-radius: 8px 8px 0 0;
+}
+
+.date-row:last-child {
+    border-radius: 0 0 8px 8px;
+}
+
+.date-name {
+    font-size: 15px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 700px) {
+
+    #sectionCards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .topic-header,
+    .topic-row {
+        grid-template-columns: 1fr 70px 85px 65px;
+        gap: 5px;
+    }
+
+    .topic-header {
+        font-size: 11px;
+    }
+
+    .topic-row {
+        font-size: 13px;
+    }
+
+    .heart {
+        font-size: 22px;
+    }
+}
+
+
+@media (max-width: 450px) {
+
+    #sectionCards {
+        grid-template-columns: 1fr;
+    }
+
+    .container {
+        width: 95%;
+        margin: 25px auto;
+    }
+}
